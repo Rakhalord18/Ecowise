@@ -1,54 +1,37 @@
-# Ecowise - Website Revamp
+# EcoWise
 
-Redesign website Ecowise dari versi Webflow yang sebelumnya menjadi lebih modern, bersih, dan profesional menggunakan HTML, Tailwind CSS, dan JavaScript.
+Website demo pengelolaan sampah Kelompok 3 Prestige Pro. Seluruh 12 tampilan dalam PDF Modul 9 tersedia, termasuk **Profil → Edit Password**. Proyek memakai HTML, CSS, dan JavaScript biasa. Semua gambar dan video disertakan di folder `assets`.
 
-## Tentang Project
+## Coba website
 
-Ecowise adalah brand dari EcoFuture Labs yang berfokus pada solusi ramah lingkungan untuk mendukung gaya hidup berkelanjutan. Website ini merupakan hasil redesign dari project kolaborasi tim pada program Studi Independen **VINIX 7**.
+Ekstrak ZIP, buka `index.html` di Chrome atau Edge, lalu pilih **Coba akun demo**. Akun ini dimulai dengan 500 EcoPoint. Untuk mencoba alur dari nol, buka **Daftar**. Simpan kode pemulihan yang muncul setelah pendaftaran untuk menggunakan **Lupa password**.
 
-## Perbaikan dari Versi Sebelumnya
+Untuk menjalankan melalui HTTP lokal, buka terminal di folder yang berisi `index.html`. Jika Python tersedia, jalankan `python -m http.server 8000` dan buka [EcoWise lokal](http://localhost:8000/).
 
-- **Desain Lebih Modern** - UI yang lebih bersih dengan color palette hijau yang konsisten
-- **Hierarki yang Jelas** - Penggunaan heading yang tepat dan struktur yang lebih terorganisir
-- **CTA Lebih Mencolok** - Tombol call-to-action yang jelas dan menarik
-- **Spacing Konsisten** - Padding dan margin yang rapi antar section
-- **Fully Responsive** - Optimal di desktop, tablet, dan mobile
-- **Better UX** - Navigasi smooth scroll, mobile menu, dan micro-interaction
-- **Faster & Lightweight** - Dibangun dengan HTML murni + Tailwind CSS via CDN
+## Unggah ke GitHub Pages
 
-## Teknologi yang Digunakan
+1. Buat atau buka repositori GitHub tujuan. Untuk akun GitHub Free, gunakan repositori publik.
+2. Unggah **isi hasil ekstraksi** ke direktori utama repositori sehingga `index.html`, `css/`, `js/`, dan `assets/` berada di tingkat yang sama. Simpan perubahan di branch `main`.
+3. Buka **Settings → Pages → Build and deployment**. Pilih **Deploy from a branch**, pilih **main** dan **/(root)**, lalu klik **Save**.
+4. Setelah deployment selesai, buka alamat situs yang ditampilkan pada halaman **Pages**.
 
-- **HTML5** - Semantic markup
-- **Tailwind CSS** - Utility-first CSS framework
-- **JavaScript (Vanilla)** - Untuk interaktivitas (mobile menu & smooth scroll)
-- **Font Awesome** - Icon library
-- **Google Fonts (Inter)** - Typography
+Navigasi memakai hash, misalnya `#pickup` dan `#marketplace/2`, sehingga tautan langsung dan refresh bekerja pada URL repositori. [Panduan sumber publikasi GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
-## Fitur
+## Alur yang dapat dicoba
 
-- Hero section dengan value proposition yang jelas
-- Produk unggulan showcase
-- Keunggulan Ecowise
-- Tentang EcoFuture Labs
-- Call-to-action section
-- Footer dengan navigasi lengkap
-- Mobile responsive navigation
-- Smooth scroll animation
+| Fitur | Cara mencoba |
+| --- | --- |
+| Penjemputan dan dampak | Isi formulir **Pick Up Sampah** dan konfirmasi. Di riwayat, pilih **Catat hasil demo** untuk memasukkan berat dan, jika tersedia, angka pengurangan emisi. Hasil memperbarui **Dampak Lingkungan** dan saldo EcoPoint. |
+| Quest dan hadiah | Selesaikan quest setelah melakukan tugasnya. Periksa saldo di **Point & Reward**, klaim hadiah, dan lihat kode demo di riwayat. |
+| Edukasi | Buka salah satu dari tiga artikel atau putar salah satu dari tiga panduan video lokal berteks bahasa Indonesia. |
+| Marketplace | Cari dan pilih produk, tambahkan ke keranjang, ubah jumlah, lalu simpan pesanan demo. Riwayat pesanan tersedia di keranjang. |
+| Akun | Daftar dan login dengan email atau nomor HP. Buka **Profile** untuk mengubah data, foto, atau kata sandi. Kata sandi awal akun contoh untuk mencoba **Edit Password** adalah `EcoWiseDemo1`. |
 
-## Preview
+## Data dan aturan demo
 
-Buka file `index.html` langsung di browser untuk melihat hasilnya.
+- Akun, profil, dan aktivitas disimpan di `localStorage` browser. Sesi memakai `sessionStorage`, atau `localStorage` jika **Ingat saya** dipilih. Data terpisah per akun dan lokasi website. Menghapus data situs akan menghapus progres di perangkat tersebut.
+- Akun ini untuk demonstrasi lokal. Gunakan identitas contoh dan kata sandi khusus demo. Kata sandi dan kode pemulihan disimpan sebagai hasil derivasi PBKDF2. Pemulihan hanya tersedia di browser tempat akun dibuat.
+- Setiap quest memberi **70 EcoPoint** sekali per periode. Quest harian berganti setiap hari, mingguan setiap Senin, dan bulanan setiap awal bulan menurut waktu perangkat.
+- Untuk menghubungkan layar pada prototipe, hasil penimbangan demo menghasilkan **10 EcoPoint per kg**. Saldo berlaku satu tahun sejak perolehan poin terakhir. Angka dampak diperbarui dari hasil yang dicatat pengguna.
+- Permintaan penjemputan, klaim hadiah, dan pesanan merupakan simulasi di perangkat. Website berjalan tanpa database, backend, pembayaran, atau layanan pengiriman. Akun dan aktivitas tidak tersinkron antarperangkat.
 
-## Link
-
-- **Original Webflow:** [https://ecowise18.webflow.io/](https://ecowise18.webflow.io/)
-- **Source Code:** [GitHub Repository](https://github.com/rakhalord18/Ecowise)
-
-## Kontributor
-
-- **Rakha Pratama Putra** - [LinkedIn](https://linkedin.com/in/rakhapratamaputra) | [GitHub](https://github.com/rakhalord18)
-- **Tim VINIX 7** - EcoFuture Labs
-
-## Catatan
-
-Website ini didesain ulang sebagai bagian dari portfolio pribadi untuk menampilkan hasil belajar dan kolaborasi tim pada program Studi Independen VINIX 7.
